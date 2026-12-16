@@ -1,0 +1,11 @@
+{
+  "name": "Control Diario de Carretillas",
+  "short_name": "Control Carretillas",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171b20",
+  "theme_color": "#20252b",
+  "description": "Aplicación de inspección diaria de carretillas"
+}

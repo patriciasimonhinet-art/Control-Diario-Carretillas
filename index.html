@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20252b">
+  <meta name="description" content="Control Diario de Carretillas">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="estilos.css">
+  <title>Control Diario de Carretillas</title>
+</head>
+<body>
+  <main class="shell">
+    <section class="welcome" aria-labelledby="app-title">
+      <div class="mark" aria-hidden="true">
+        <div class="forklift">▰</div>
+        <div class="check">✓</div>
+      </div>
+      <p class="eyebrow">SEGURIDAD · ALMACÉN</p>
+      <h1 id="app-title">CONTROL DIARIO<br><span>DE CARRETILLAS</span></h1>
+      <p class="subtitle">Inspección diaria de equipos</p>
+      <button id="enter" class="primary">ENTRAR</button>
+      <p class="note">Versión inicial de preparación</p>
+    </section>
+    <section id="login" class="panel hidden" aria-labelledby="login-title">
+      <button id="back" class="back">← Volver</button>
+      <p class="eyebrow">ACCESO DE PERSONAL</p>
+      <h2 id="login-title">Identificación</h2>
+      <label for="person">Selecciona tu usuario</label>
+      <select id="person">
+        <option value="">Seleccionar usuario…</option>
+        <optgroup label="Carretilleros">
+          <option>Carlos Martínez</option>
+          <option>Javier Rodríguez</option>
+          <option>Miguel Sánchez</option>
+          <option>Antonio García</option>
+          <option>David Fernández</option>
+        </optgroup>
+        <optgroup label="Mantenimiento">
+          <option>Técnico de Mantenimiento</option>
+        </optgroup>
+      </select>
+      <label for="pin">PIN personal</label>
+      <input id="pin" inputmode="numeric" autocomplete="off" maxlength="4" pattern="[0-9]{4}" placeholder="••••" type="password">
+      <p class="warning">La autenticación todavía no está conectada. No introduzcas PIN reales en esta versión.</p>
+      <button class="primary" id="demo-login">Continuar</button>
+      <p id="message" class="message" role="status"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
